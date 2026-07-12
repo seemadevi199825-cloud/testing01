@@ -1,0 +1,12 @@
+node_modules/
+.env
+
+# SQLite database + WAL files (generated automatically on first run)
+/data/*.sqlite
+/data/*.sqlite-shm
+/data/*.sqlite-wal
+!/data/.gitkeep
+
+# Uploaded featured images (arrives in Milestone 2.4)
+/public/uploads/*
+!/public/uploads/.gitkeep
